@@ -135,7 +135,6 @@ I am a passionate **Flutter Developer** at **Sparktech Agency**, Dhaka. With a s
 - 💎 Subscription tiers with Stripe and Google Play / Apple In-App Purchases (IAP).
 - **Tech Stack:** `Flutter` `GetX` `Geolocator` `Stripe` `IAP` `FCM` `AdMob`
 
----
 
 ### 🍔 ***Brain Denner*** · *Smart Nutrition & Restaurant Discovery*
 > **Lifestyle & health companion for restaurant meal tracking, macro calculation, and personalized dietary insights.**
@@ -151,7 +150,6 @@ I am actively available for:
 - 💼 **Full-time / Remote Flutter Developer roles**
 - 🚀 **Contract & High-Impact Freelance Projects**
 - 🤝 **Open-source collaborations**
-
 - 
 <div align="center">
   <br/>
