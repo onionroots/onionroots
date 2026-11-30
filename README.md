@@ -143,7 +143,6 @@ I am a passionate **Flutter Developer** at **Sparktech Agency**, Dhaka. With a s
 - ⚡ Offline-first image caching and responsive diet metric charts.
 - **Tech Stack:** `Flutter` `GetX` `Dio` `Cached Network Image` `Clean Architecture`
 
-
 ## 📬 Let's Connect & Build Together
 
 I am actively available for:
