@@ -149,6 +149,7 @@ I am actively available for:
 - 💼 **Full-time / Remote Flutter Developer roles**
 - 🚀 **Contract & High-Impact Freelance Projects**
 - 🤝 **Open-source collaborations**
+- 
 
  
 <div align="center">
