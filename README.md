@@ -36,7 +36,7 @@
 
 I am a passionate **Flutter Developer** at **Sparktech Agency**, Dhaka. With a strong track record of engineering cross-platform applications end-to-end, I specialize in translating complex business logic into smooth, responsive, 60fps mobile experiences.
 
-- 🏗️ **Architecture:** Clean Architecture, Feature-First modular structure, SOLID principles.
+- 🏗️ **Architecture:** Clean Architecture, Feature-First modular structure.
 - ⚡ **State Management:** GetX, Cubit / Bloc, Riverpod patterns.
 - 🌐 **Real-time & Network:** WebSockets, Socket.IO, Dio, RESTful APIs, Offline Caching.
 - 🚀 **Lifecycle:** From Figma designs to Play Store & App Store deployment, compliance, and post-launch maintenance.
@@ -60,7 +60,7 @@ I am a passionate **Flutter Developer** at **Sparktech Agency**, Dhaka. With a s
 - **Languages:** Dart, Java (Native Android), Kotlin
 - **Framework:** Flutter SDK (Multi-platform)
 - **Architecture:** Clean Architecture (Domain, Data, Presentation), MVC / MVVM
-- **State Management:** GetX, Cubit / Bloc
+- **State Management:** GetX, Cubi
 
 ### 🌐 Real-Time & Networking
 - **Protocols:** WebSockets (`ws://`, `wss://`), Socket.IO
@@ -78,7 +78,6 @@ I am a passionate **Flutter Developer** at **Sparktech Agency**, Dhaka. With a s
 ### 🗺️ Maps, Design & DevOps
 - **Maps:** Google Maps SDK, Geolocator, Custom Polylines & Live Markers
 - **UI/UX:** ScreenUtil, Glassmorphism, Skeletonizer, Shimmer, Custom Painters
-- **CI/CD & Version Control:** Git, GitHub Actions, Fastlane
 
 </td>
 </tr>
