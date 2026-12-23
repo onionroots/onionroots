@@ -34,10 +34,10 @@
 ---
 ## 👨‍💻 About Me
 
-I am a passionate **Flutter Developer** at **Sparktech Agency**, Dhaka. With a strong track record of engineering cross-platform applications end-to-end, I specialize in translating complex business logic into smooth, responsive, 60fps mobile experiences.
+I am a passionate **Flutter Developer** in Dhaka. With a strong track record of engineering cross-platform applications end-to-end, I specialize in translating complex business logic into smooth, responsive, 60fps mobile experiences.
 
 - 🏗️ **Architecture:** Clean Architecture, Feature-First modular structure.
-- ⚡ **State Management:** GetX, Cubit / Bloc, Riverpod patterns.
+- ⚡ **State Management:** GetX, Cubit patterns.
 - 🌐 **Real-time & Network:** WebSockets, Socket.IO, Dio, RESTful APIs, Offline Caching.
 - 🚀 **Lifecycle:** From Figma designs to Play Store & App Store deployment, compliance, and post-launch maintenance.
 
@@ -59,8 +59,8 @@ I am a passionate **Flutter Developer** at **Sparktech Agency**, Dhaka. With a s
 ### 💻 Core & Architecture
 - **Languages:** Dart, Java (Native Android), Kotlin
 - **Framework:** Flutter SDK (Multi-platform)
-- **Architecture:** Clean Architecture (Domain, Data, Presentation), MVC / MVVM
-- **State Management:** GetX, Cubi
+- **Architecture:**  MVC
+- **State Management:** GetX, Cubit
 
 ### 🌐 Real-Time & Networking
 - **Protocols:** WebSockets (`ws://`, `wss://`), Socket.IO
@@ -73,7 +73,7 @@ I am a passionate **Flutter Developer** at **Sparktech Agency**, Dhaka. With a s
 ### 🔥 Backend & Cloud Services
 - **Firebase:** Cloud Messaging (FCM), Crashlytics, Authentication, Analytics
 - **Storage:** Flutter Secure Storage, SharedPreferences, Sqflite, Cache Manager
-- **Payments:** Stripe Gateway, Google In-App Purchases (IAP), Apple StoreKit
+- **Payments:** Stripe Gateway, Google In-App Purchases (IAP), Revenue Cat
 
 ### 🗺️ Maps, Design & DevOps
 - **Maps:** Google Maps SDK, Geolocator, Custom Polylines & Live Markers
