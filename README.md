@@ -1,29 +1,33 @@
  <div align="center">
 
-<img src="./assets/banner.png" alt="MD Ibrahim Nazmul - Flutter Developer" width="100%" />
+<img src="./assets/banner.png" alt="MD EBRAHIM NAZMUL - Flutter Developer Banner" width="100%" />
 
-# MD IBRAHIM NAZMUL
+</div>
 
-### 🚀 Flutter & Native Mobile Application Developer
+<br/>
 
-**Building Scalable, Pixel-Perfect & High-Performance Mobile Applications**
+<div align="center">
 
-<p>
-<img src="https://komarev.com/ghpvc/?username=onionroots&label=Profile%20Views&color=0e75b6&style=flat-square" />
-<img src="https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-orange?style=flat-square" />
-<img src="https://img.shields.io/badge/Open%20To-Remote%20%7C%20Full--Time-brightgreen?style=flat-square" />
+### 📱 MD EBRAHIM NAZMUL · MOBILE APPLICATION DEVELOPER (FLUTTER & NATIVE)
+
+**Building Scalable, Pixel-Perfect & High-Performance Mobile Apps (Android & iOS)**
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=onionroots&label=Profile%20Views&color=0e75b6&style=flat-square" alt="views" />
+  <img src="https://img.shields.io/badge/Based%20in-Dhaka%2C%20Bangladesh-orange?style=flat-square" alt="location" />
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20%7C%20Full--Time-brightgreen?style=flat-square" alt="availability" />
 </p>
 
-<p>
-<a href="https://github.com/onionroots">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://linkedin.com/in/md-ebrahim-nazmul-143014275/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:ebrahim.nazmul@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<p align="center">
+  <a href="https://github.com/onionroots">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/md-ebrahim-nazmul-143014275/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ebrahim.nazmul@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 </div>
@@ -32,186 +36,106 @@
 
 ## 👨‍💻 About Me
 
-I'm a passionate **Flutter & Mobile Application Developer** based in Dhaka, Bangladesh, specializing in building scalable, responsive, and high-performance Android and iOS applications.
+I am a passionate **Flutter Developer** in Dhaka. With a strong track record of engineering cross-platform applications end-to-end, I specialize in translating complex business logic into smooth, responsive, 60fps mobile experiences.
 
-I enjoy transforming complex business requirements and Figma designs into production-ready mobile experiences with clean architecture, maintainable code, and smooth user interactions.
+- 🏗️ **Architecture:** Clean Architecture, Feature-First modular structure.
+- ⚡ **State Management:** GetX, Cubit patterns.
+- 🌐 **Real-time & Network:** WebSockets, Socket.IO, Dio, RESTful APIs, Offline Caching.
+- 🚀 **Lifecycle:** From Figma designs to Play Store & App Store deployment, compliance, and post-launch maintenance.
 
-- 🏗️ **Architecture:** Clean Architecture, Feature-First Architecture
-- ⚡ **State Management:** GetX, Cubit
-- 🌐 **Networking:** REST APIs, Dio, WebSockets, Socket.IO
-- 🔥 **Backend:** Firebase, Custom REST APIs
-- 📱 **Platforms:** Android, iOS
-- 🚀 **Deployment:** Google Play Store & Apple App Store
-- 📦 **Delivery Experience:** 10+ Production Mobile Applications
-
-```yaml
-developer:
-  name: MD Ibrahim Nazmul
-  role: Flutter Developer
-  location: Dhaka, Bangladesh
-
-expertise:
-  - Cross-Platform Mobile Development
-  - Clean Architecture
-  - Real-Time Communication
-  - API Integration
-  - Pixel-Perfect UI Development
-  - App Store Deployment
-
-current_focus:
-  - AI-Powered Applications
-  - Real-Time WebSockets
-  - Flutter Performance Optimization
-  - Native Android Integrations
-
-daily_stack:
-  - Flutter
-  - Dart
-  - GetX
-  - Cubit
-  - Dio
-  - Firebase
-  - Git
+```text
+🔭 Current Focus        Next-Gen AI Apps, Real-time WebSockets, Micro-animations
+🌱 Exploring            Advanced performance profiling & Flutter native C++ / JNI integrations
+🛠 Daily Stack          Flutter · Dart · GetX · WebSockets · Dio · Firebase · Maps
+📦 Delivery Record      10+ Production mobile apps deployed across Android & iOS
+⚡ Engineering Motto    "Pixel-perfect UI meets bulletproof architectural foundations"
 ```
 
 ---
 
-## 🛠️ Tech Stack & Technologies
+## 🛠 Tech Stack & Tools
 
-### 💻 Languages & Frameworks
+<table>
+<tr>
+<td valign="top" width="50%">
 
-<p>
-<img src="https://skillicons.dev/icons?i=dart,flutter,java,kotlin" />
-</p>
+### 💻 Core & Architecture
+- **Languages:** Dart, Java (Native Android), Kotlin
+- **Framework:** Flutter SDK (Multi-platform)
+- **Architecture:** Clean Architecture, MVC
+- **State Management:** GetX, Cubit
 
-### 🏗️ Architecture & State Management
+### 🌐 Real-Time & Networking
+- **Protocols:** WebSockets (`ws://`, `wss://`), Socket.IO
+- **HTTP Client:** Dio, Pretty Dio Logger, Interceptors, Token Refreshing
+- **Audio & Media:** Flutter TTS, Speech-to-Text, Voice Messaging
 
-- Clean Architecture
-- Feature-First Architecture
-- GetX
-- Cubit / Flutter Bloc
-- MVC
+</td>
+<td valign="top" width="50%">
 
-### 🌐 Networking & Real-Time Communication
+### 🔥 Backend & Cloud Services
+- **Firebase:** Cloud Messaging (FCM), Crashlytics, Authentication, Analytics
+- **Storage:** Flutter Secure Storage, SharedPreferences, Sqflite, Cache Manager
+- **Payments:** Stripe Gateway, Google In-App Purchases (IAP), RevenueCat
 
-- RESTful APIs
-- Dio & Interceptors
-- WebSockets (`ws://`, `wss://`)
-- Socket.IO
-- Authentication & Token Refreshing
-- Offline Data Caching
+### 🗺️ Maps, Design & DevOps
+- **Maps:** Google Maps SDK, Geolocator, Custom Polylines & Live Markers
+- **UI/UX:** ScreenUtil, Glassmorphism, Skeletonizer, Shimmer, Custom Painters
 
-### 🔥 Backend & Database
-
-- Firebase Authentication
-- Firebase Cloud Messaging (FCM)
-- Firebase Crashlytics
-- Firebase Analytics
-- SQLite / Sqflite
-- SharedPreferences
-- Flutter Secure Storage
-
-### 💳 Payments & Monetization
-
-- Stripe Payment Gateway
-- Google Play In-App Purchases
-- Apple In-App Purchases
-- RevenueCat
-
-### 🗺️ Maps, UI/UX & Design
-
-- Google Maps SDK
-- Geolocator
-- Custom Polylines & Live Markers
-- ScreenUtil
-- Custom Painters
-- Glassmorphism
-- Skeletonizer & Shimmer
-- Figma to Flutter UI Implementation
-
-### 🔧 Development Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,linux" />
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🚀 Featured Projects
 
-### ⏳ 1. My Time Machine
-**AI Life Simulation & Future Trajectory Platform**
+### ⏳ ***My Time Machine*** · *AI Life Simulation & Trajectory Platform*
+> **An innovative AI-powered coaching & future trajectory simulator that generates personalized timeline projections, daily alignment missions, and dynamic future scenarios.**
 
-An AI-powered life coaching platform that generates personalized future scenarios, daily alignment missions, and interactive life trajectory simulations.
-
-**Key Features**
-- 🧠 Real-time AI timeline generation using WebSockets.
-- 🔮 AI-powered future portraits and predictive storytelling.
-- ⏳ Inspire Me & Scrooge Me future simulations.
-- 🎙️ Speech-to-Text and Text-to-Speech integration.
-- 📊 Daily alignment tracking and dynamic analytics.
-
-**Tech Stack:** `Flutter` `GetX` `WebSockets` `Dio` `TTS` `Speech-to-Text` `Clean Architecture`
+- 🧠 **Real-Time AI Timeline Engine:** Integrated real-time WebSockets (`wss://`) for interactive Onboarding, Headline generation, and AI Life Trajectory simulations.
+- 🔮 **Inspire Me & Scrooge Me (Time Jump):** Generates AI future portraits and rich predictive stories (Wanted vs Avoided futures) with live circular orbital progress animation.
+- 🎙️ **Voice & Audio Integration:** Speech-to-Text for seamless conversational input and natural Text-To-Speech (TTS) for story narration.
+- 📊 **Dynamic Analytics:** Daily Alignment tracking, category impact graphs, and mission history visualizations.
+- **Tech Stack:** `Flutter` `GetX` `WebSockets` `Dio` `TTS` `Speech-to-Text` `Clean Architecture` `SharedPreferences`
 
 ---
 
-### 🏥 2. Permawell Health Care
-**Telehealth & Doctor Discovery Platform**
+### 🏥 ***Permawell Health Care*** · *Telehealth & Doctor Discovery*
+> **Comprehensive healthcare ecosystem connecting patients with verified specialists through seamless scheduling and telemedicine.**
 
-A healthcare ecosystem connecting patients with healthcare professionals through appointment scheduling and digital consultations.
-
-**Key Features**
-- 🩺 Doctor discovery by specialty, ratings, and location.
-- 📅 Appointment scheduling and payment integration.
-- 💬 Real-time doctor-patient communication.
-- 📑 Digital prescription sharing.
-
-**Tech Stack:** `Flutter` `GetX` `Firebase` `Dio` `REST APIs` `Payment Gateway`
+- 🩺 Search doctors by specialty, ratings, location, and hospital affiliation.
+- 📅 Instant appointment scheduling with integrated payment gateway.
+- 💬 Real-time doctor-patient consultation and prescription sharing.
+- **Tech Stack:** `Flutter` `GetX` `Firebase` `REST API (Dio)` `Payment Gateway`
 
 ---
 
-### 📦 3. MileSquad
-**On-Demand Logistics & Parcel Delivery**
+### 📦 ***MileSquad*** · *On-Demand Logistics & Parcel Delivery*
+> **Dual-application delivery ecosystem featuring real-time rider tracking, route optimization, and live dispatch management.**
 
-A delivery management ecosystem featuring customer and rider applications with real-time tracking and dispatch management.
-
-**Key Features**
-- 📍 Live rider location tracking.
-- 🗺️ Google Maps route navigation.
-- ⚡ Real-time parcel status updates using Socket.IO.
-- 🔔 Firebase Cloud Messaging notifications.
-
-**Tech Stack:** `Flutter` `GetX` `Socket.IO` `Google Maps` `FCM` `REST APIs`
+- 📍 Live rider location tracking with turn-by-turn route navigation via Google Maps.
+- ⚡ Real-time parcel status updates and instant dispatching using Socket.IO.
+- 🔔 Push notifications powered by Firebase Cloud Messaging (FCM).
+- **Tech Stack:** `Flutter` `GetX` `Socket.IO` `Google Maps SDK` `FCM` `REST API`
 
 ---
 
-### ⚖️ 4. Panama Legal
-**Legal Consultation & Digital Document Platform**
+### ⚖️ ***Panama Legal*** · *Legal Consultation & Digital Library*
+> **Secure legal tech platform offering lawyer consultations, triage workflow, and digital legal document management.**
 
-A legal technology application designed to simplify lawyer consultations and digital document management.
-
-**Key Features**
-- 📑 In-app legal document viewing using Syncfusion PDF.
-- 🔒 Secure legal consultation chat.
-- 💬 Real-time communication.
-- 📂 Digital document management.
-
-**Tech Stack:** `Flutter` `GetX` `Socket.IO` `Syncfusion PDF` `Dio` `Secure Storage`
+- 📑 High-performance in-app legal document viewer and search with Syncfusion PDF.
+- 🔒 Secure legal consultation chat rooms.
+- **Tech Stack:** `Flutter` `GetX` `Socket.IO` `Syncfusion PDF` `Dio` `Secure Storage`
 
 ---
 
-### 📍 5. Just Clicker
-**Proximity-Based Social Networking Application**
+### 📍 ***Just Clicker*** · *Proximity-Based Social Networking*
+> **Location-aware social application connecting users based on geofencing, common interests, and real-time proximity.**
 
-A location-aware social networking platform connecting users based on proximity and shared interests.
-
-**Key Features**
-- 🧭 Radius-based nearby user discovery.
-- 📡 Live location and radar scanning.
-- 💎 Subscription management.
-- 💳 Stripe and In-App Purchase integration.
-
-**Tech Stack:** `Flutter` `GetX` `Geolocator` `Stripe` `IAP` `FCM` `AdMob`
+- 🧭 Radius-based nearby user discovery and live radar scanning.
+- 💎 Subscription tiers with Stripe and Google Play / Apple In-App Purchases (IAP).
+- **Tech Stack:** `Flutter` `GetX` `Geolocator` `Stripe` `IAP` `FCM` `AdMob`
 
 **Available on:**
 - [🍎 App Store](https://apps.apple.com/app/id6763187026)
@@ -219,116 +143,47 @@ A location-aware social networking platform connecting users based on proximity 
 
 ---
 
-### 🍔 6. Brain Denner
-**Smart Nutrition & Restaurant Discovery**
+### 🍔 ***Brain Denner*** · *Smart Nutrition & Restaurant Discovery*
+> **Lifestyle & health companion for restaurant meal tracking, macro calculation, and personalized dietary insights.**
 
-A lifestyle application focused on food discovery, nutritional tracking, and personalized dietary insights.
-
-**Key Features**
-- 🥗 Food search and nutritional information.
-- 📊 Macronutrient calculations.
-- 🎯 Personalized goal tracking.
-- ⚡ Offline-first image caching.
-- 📈 Dynamic nutrition charts.
-
-**Tech Stack:** `Flutter` `GetX` `Dio` `Cached Network Image` `Clean Architecture`
+- 🥗 Intelligent food search, macro-nutrient calculations, and goal tracking.
+- ⚡ Offline-first image caching and responsive diet metric charts.
+- **Tech Stack:** `Flutter` `GetX` `Dio` `Cached Network Image` `Clean Architecture`
 
 ---
 
-## 📱 Published Applications
+### 🪟 ***Glass Widgets*** · *Customizable Glassmorphism Widget Application*
+> **Customizable Android widget application developed under ONION TECH.**
 
-Applications developed and delivered across Google Play Store and Apple App Store.
-
-### 🪟 Glass Widgets
-**Customizable Glassmorphism Widget Application**
-
-An Android application developed under ONION TECH, featuring customizable glass-inspired widgets.
-
-<a href="https://play.google.com/store/apps/details?id=com.oniontech.glasswidget">
-<img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" />
-</a>
-
-### 📦 Expiry Bin – Expiry Reminder
-**Smart Product Expiry & Reminder Management**
-
-A product management application that helps users track expiry dates, organize products, and receive expiry reminders.
-
-<a href="https://play.google.com/store/apps/details?id=com.oniontech.expirybin">
-<img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" />
-</a>
-
-### 📍 Just Clicker
-**Proximity-Based Social Networking**
-
-<a href="https://apps.apple.com/app/id6763187026">
-<img src="https://img.shields.io/badge/App_Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white" />
-</a>
-<a href="https://play.google.com/store/apps/details?id=com.justmetaverse.justclicker">
-<img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" />
-</a>
-
-### ⚖️ PV & Asociados
-**Legal Services & Consultation Application**
-
-<a href="https://apps.apple.com/app/id6821228575">
-<img src="https://img.shields.io/badge/App_Store-Download-000000?style=for-the-badge&logo=apple&logoColor=white" />
-</a>
-<a href="https://play.google.com/store/apps/details?id=com.pvassociados.pvapp">
-<img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" />
-</a>
+- **Platform:** Android
+- **Google Play:** [Download Glass Widgets](https://play.google.com/store/apps/details?id=com.oniontech.glasswidget)
 
 ---
 
-## 📊 GitHub Statistics
+### 📦 ***Expiry Bin – Expiry Reminder***
+> **Smart product expiry management application with expiry tracking and reminders.**
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=onionroots&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=onionroots&theme=tokyonight&hide_border=true" />
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=onionroots&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
+- **Platform:** Android
+- **Google Play:** [Download Expiry Bin](https://play.google.com/store/apps/details?id=com.oniontech.expirybin)
 
 ---
 
-## 🎯 Career & Collaboration
+### ⚖️ ***PV & Asociados*** · *Legal Services & Consultation*
+> **Legal services and consultation mobile application.**
 
-I'm interested in:
-
-- 💼 Full-Time Flutter / Mobile Application Developer Opportunities
-- 🌍 Remote Development Opportunities
-- 🚀 Freelance & Contract-Based Projects
-- 🤝 Open-Source Collaborations
-- 🧠 Challenging Mobile Application Projects
+- **App Store:** [Download on iOS](https://apps.apple.com/app/id6821228575)
+- **Google Play:** [Download on Android](https://play.google.com/store/apps/details?id=com.pvassociados.pvapp)
 
 ---
 
 ## 📬 Let's Connect & Build Together
 
-Have an interesting project, collaboration, or job opportunity?
-
-Feel free to reach out. Let's build something amazing together!
+I am actively available for:
+- 💼 **Full-time / Remote Flutter Developer roles**
+- 🚀 **Contract & High-Impact Freelance Projects**
+- 🤝 **Open-source collaborations**
 
 <div align="center">
-
-<a href="https://github.com/onionroots">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://linkedin.com/in/md-ebrahim-nazmul-143014275/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:ebrahim.nazmul@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-### 💡 Eat → Code → Sleep → Repeat 🚀
-
-**Thanks for visiting my GitHub profile!**
-
+  <br/>
+  <code><b>💡 "Eat → Code → Sleep → Repeat" 🚀</b></code>
 </div>
