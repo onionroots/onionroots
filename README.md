@@ -8,7 +8,7 @@
 
 <div align="center">
 
-### 📱 MD EBRAHIM NAZMUL · Jr Flutter Developer
+### 📱 MD EBRAHIM NAZMUL · MOBILE APPLICATION DEVELOPER(FLUTTER & NATIVE)
 **Building Scalable, Pixel-Perfect & High-Performance Mobile Apps (Android & iOS)**
 
 <p align="center">
